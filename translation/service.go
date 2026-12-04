@@ -12,8 +12,8 @@ import (
 	"github.com/rdkcentral/tr1d1um/auth"
 	"github.com/rdkcentral/tr1d1um/transaction"
 
-	"github.com/xmidt-org/wrp-go/v5"
-	"github.com/xmidt-org/wrphttp"
+	"github.com/rdkcentral/wrp-go/v5"
+	"github.com/rdkcentral/wrphttp"
 )
 
 // Service represents the Webpa-Tr1d1um component that translates WDMP data into WRP

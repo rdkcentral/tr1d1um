@@ -12,9 +12,9 @@ import (
 	"github.com/justinas/alice"
 	"go.uber.org/zap"
 
-	"github.com/xmidt-org/bascule"
-	"github.com/xmidt-org/bascule/basculehttp"
-	"github.com/xmidt-org/sallust"
+	"github.com/rdkcentral/bascule"
+	"github.com/rdkcentral/bascule/basculehttp"
+	"github.com/rdkcentral/sallust"
 )
 
 // The request logger fields that describe the caller.  Every line logged

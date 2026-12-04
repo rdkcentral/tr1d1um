@@ -14,7 +14,7 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/xmidt-org/wrp-go/v5"
+	"github.com/rdkcentral/wrp-go/v5"
 )
 
 // ---------------------------------------------------------------------------

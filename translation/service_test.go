@@ -15,10 +15,10 @@ import (
 	"github.com/stretchr/testify/mock"
 	"github.com/stretchr/testify/require"
 
+	"github.com/rdkcentral/bascule/basculehttp"
 	"github.com/rdkcentral/tr1d1um/auth"
-	"github.com/xmidt-org/bascule/basculehttp"
-	"github.com/xmidt-org/wrp-go/v5"
-	"github.com/xmidt-org/wrphttp"
+	"github.com/rdkcentral/wrp-go/v5"
+	"github.com/rdkcentral/wrphttp"
 )
 
 func TestSendWRP(t *testing.T) {

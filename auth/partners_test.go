@@ -11,8 +11,8 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	anclaauth "github.com/xmidt-org/ancla/auth"
-	"github.com/xmidt-org/bascule"
+	anclaauth "github.com/rdkcentral/ancla/auth"
+	"github.com/rdkcentral/bascule"
 )
 
 func TestPartnerIDs(t *testing.T) {

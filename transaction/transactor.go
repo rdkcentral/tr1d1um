@@ -19,9 +19,9 @@ import (
 	"go.uber.org/zap"
 	"go.uber.org/zap/zapcore"
 
-	"github.com/xmidt-org/candlelight"
-	"github.com/xmidt-org/sallust"
-	"github.com/xmidt-org/wrp-go/v5"
+	"github.com/rdkcentral/candlelight"
+	"github.com/rdkcentral/sallust"
+	"github.com/rdkcentral/wrp-go/v5"
 )
 
 // bearerFingerprint is the nested log object emitted when credential

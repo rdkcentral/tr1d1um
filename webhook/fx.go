@@ -8,10 +8,10 @@ import (
 
 	"go.uber.org/fx"
 
+	"github.com/rdkcentral/ancla"
+	"github.com/rdkcentral/ancla/anclafx"
+	"github.com/rdkcentral/ancla/schema"
 	"github.com/rdkcentral/tr1d1um/internal/viperfx"
-	"github.com/xmidt-org/ancla"
-	"github.com/xmidt-org/ancla/anclafx"
-	"github.com/xmidt-org/ancla/schema"
 )
 
 const module = "tr1d1um.webhook"

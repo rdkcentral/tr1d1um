@@ -18,8 +18,8 @@ import (
 	"github.com/prometheus/client_golang/prometheus"
 	"go.uber.org/zap"
 
-	"github.com/xmidt-org/bascule"
-	"github.com/xmidt-org/tokenrate"
+	"github.com/rdkcentral/bascule"
+	"github.com/rdkcentral/tokenrate"
 )
 
 const rateConfigKey = "auth.inbound.JWT.Rate"

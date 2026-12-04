@@ -29,7 +29,7 @@ import (
 	"github.com/stretchr/testify/require"
 	"go.uber.org/zap"
 
-	"github.com/xmidt-org/clortho"
+	"github.com/rdkcentral/clortho"
 )
 
 const (

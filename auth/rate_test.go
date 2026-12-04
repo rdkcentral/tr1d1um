@@ -23,8 +23,8 @@ import (
 	"go.uber.org/zap/zapcore"
 	"go.uber.org/zap/zaptest/observer"
 
-	"github.com/xmidt-org/bascule"
-	"github.com/xmidt-org/tokenrate"
+	"github.com/rdkcentral/bascule"
+	"github.com/rdkcentral/tokenrate"
 )
 
 const (

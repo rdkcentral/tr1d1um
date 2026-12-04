@@ -21,10 +21,10 @@ import (
 	"github.com/spf13/viper"
 	"go.uber.org/zap"
 
-	"github.com/xmidt-org/bascule"
-	"github.com/xmidt-org/bascule/basculehttp"
-	"github.com/xmidt-org/bascule/basculehttp/basculecaps"
-	"github.com/xmidt-org/bascule/basculejwt"
+	"github.com/rdkcentral/bascule"
+	"github.com/rdkcentral/bascule/basculehttp"
+	"github.com/rdkcentral/bascule/basculehttp/basculecaps"
+	"github.com/rdkcentral/bascule/basculejwt"
 )
 
 const (

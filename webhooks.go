@@ -14,11 +14,11 @@ import (
 	"github.com/gorilla/mux"
 	"go.uber.org/zap"
 
-	"github.com/xmidt-org/ancla"
-	anclaauth "github.com/xmidt-org/ancla/auth"
-	"github.com/xmidt-org/ancla/schema"
-	"github.com/xmidt-org/sallust"
-	webhook "github.com/xmidt-org/webhook-schema"
+	"github.com/rdkcentral/ancla"
+	anclaauth "github.com/rdkcentral/ancla/auth"
+	"github.com/rdkcentral/ancla/schema"
+	"github.com/rdkcentral/sallust"
+	webhook "github.com/rdkcentral/webhook-schema"
 )
 
 // Errors a webhook listing is refused with.

@@ -9,7 +9,7 @@ import (
 
 	"github.com/stretchr/testify/mock"
 
-	"github.com/xmidt-org/bascule/basculehttp"
+	"github.com/rdkcentral/bascule/basculehttp"
 )
 
 const (

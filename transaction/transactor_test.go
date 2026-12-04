@@ -24,8 +24,8 @@ import (
 	"go.uber.org/zap/zapcore"
 	"go.uber.org/zap/zaptest/observer"
 
-	"github.com/xmidt-org/candlelight"
-	"github.com/xmidt-org/sallust"
+	"github.com/rdkcentral/candlelight"
+	"github.com/rdkcentral/sallust"
 )
 
 func TestTransactError(t *testing.T) {

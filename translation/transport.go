@@ -17,14 +17,14 @@ import (
 	"github.com/spf13/cast"
 	"go.uber.org/zap"
 
+	"github.com/rdkcentral/bascule"
+	"github.com/rdkcentral/bascule/basculejwt"
+	"github.com/rdkcentral/candlelight"
+	"github.com/rdkcentral/sallust"
 	"github.com/rdkcentral/tr1d1um/auth"
 	"github.com/rdkcentral/tr1d1um/paramfilter"
 	"github.com/rdkcentral/tr1d1um/transaction"
-	"github.com/xmidt-org/bascule"
-	"github.com/xmidt-org/bascule/basculejwt"
-	"github.com/xmidt-org/candlelight"
-	"github.com/xmidt-org/sallust"
-	"github.com/xmidt-org/wrp-go/v5"
+	"github.com/rdkcentral/wrp-go/v5"
 )
 
 const (

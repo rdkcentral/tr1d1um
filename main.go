@@ -16,16 +16,16 @@ import (
 	"go.uber.org/fx/fxevent"
 	"go.uber.org/zap"
 
+	"github.com/rdkcentral/touchstone"
+	"github.com/rdkcentral/touchstone/touchhttp"
 	"github.com/rdkcentral/tr1d1um/auth"
 	"github.com/rdkcentral/tr1d1um/internal/viperfx"
 	"github.com/rdkcentral/tr1d1um/webhook"
-	"github.com/xmidt-org/touchstone"
-	"github.com/xmidt-org/touchstone/touchhttp"
 
 	"github.com/spf13/pflag"
 	"github.com/spf13/viper"
 
-	"github.com/xmidt-org/candlelight"
+	"github.com/rdkcentral/candlelight"
 )
 
 // convenient global values

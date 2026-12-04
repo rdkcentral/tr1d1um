@@ -20,9 +20,9 @@ import (
 	"github.com/stretchr/testify/require"
 	"go.uber.org/zap"
 
-	"github.com/xmidt-org/ancla"
-	"github.com/xmidt-org/ancla/schema"
-	webhook "github.com/xmidt-org/webhook-schema"
+	"github.com/rdkcentral/ancla"
+	"github.com/rdkcentral/ancla/schema"
+	webhook "github.com/rdkcentral/webhook-schema"
 
 	"github.com/rdkcentral/tr1d1um/transaction"
 )

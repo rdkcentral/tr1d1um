@@ -17,7 +17,7 @@ import (
 	"go.uber.org/zap/zapcore"
 	"go.uber.org/zap/zaptest/observer"
 
-	"github.com/xmidt-org/sallust"
+	"github.com/rdkcentral/sallust"
 )
 
 func TestCallerMessage(t *testing.T) {

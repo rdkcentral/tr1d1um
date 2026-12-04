@@ -7,7 +7,7 @@ import (
 	"context"
 
 	"github.com/rdkcentral/tr1d1um/transaction"
-	"github.com/xmidt-org/wrp-go/v5"
+	"github.com/rdkcentral/wrp-go/v5"
 )
 
 type wrpRequest struct {

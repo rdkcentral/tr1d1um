@@ -11,8 +11,8 @@ import (
 
 	"go.uber.org/zap"
 
-	"github.com/xmidt-org/candlelight"
-	"github.com/xmidt-org/sallust"
+	"github.com/rdkcentral/candlelight"
+	"github.com/rdkcentral/sallust"
 )
 
 // LoggerFunc is a strategy for adding key/value pairs (possibly) based on an HTTP request.

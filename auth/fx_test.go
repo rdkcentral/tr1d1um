@@ -18,10 +18,10 @@ import (
 	"go.uber.org/fx"
 	"go.uber.org/zap"
 
-	anclaauth "github.com/xmidt-org/ancla/auth"
-	"github.com/xmidt-org/clortho"
-	"github.com/xmidt-org/clortho/clorthofx"
-	"github.com/xmidt-org/touchstone"
+	anclaauth "github.com/rdkcentral/ancla/auth"
+	"github.com/rdkcentral/clortho"
+	"github.com/rdkcentral/clortho/clorthofx"
+	"github.com/rdkcentral/touchstone"
 )
 
 // clortho's configuration types carry no struct tags, so this checks that the

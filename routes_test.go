@@ -22,11 +22,11 @@ import (
 	"github.com/stretchr/testify/require"
 	"go.uber.org/zap"
 
-	"github.com/xmidt-org/ancla"
-	"github.com/xmidt-org/ancla/schema"
-	"github.com/xmidt-org/touchstone"
-	"github.com/xmidt-org/touchstone/touchhttp"
-	webhook "github.com/xmidt-org/webhook-schema"
+	"github.com/rdkcentral/ancla"
+	"github.com/rdkcentral/ancla/schema"
+	"github.com/rdkcentral/touchstone"
+	"github.com/rdkcentral/touchstone/touchhttp"
+	webhook "github.com/rdkcentral/webhook-schema"
 )
 
 const (

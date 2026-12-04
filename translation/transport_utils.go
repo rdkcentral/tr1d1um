@@ -15,14 +15,14 @@ import (
 
 	"go.uber.org/zap"
 
+	"github.com/rdkcentral/sallust"
 	"github.com/rdkcentral/tr1d1um/paramfilter"
 	"github.com/rdkcentral/tr1d1um/transaction"
-	"github.com/xmidt-org/sallust"
 
 	"github.com/gorilla/mux"
 
 	"github.com/rdkcentral/tr1d1um/auth"
-	"github.com/xmidt-org/wrp-go/v5"
+	"github.com/rdkcentral/wrp-go/v5"
 )
 
 /* Functions that help decode a given SET request to TR1D1UM */

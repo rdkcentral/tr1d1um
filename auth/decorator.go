@@ -17,7 +17,7 @@ import (
 	"github.com/lestrrat-go/jwx/v4/jwt"
 	"github.com/spf13/viper"
 
-	"github.com/xmidt-org/bascule/basculehttp"
+	"github.com/rdkcentral/bascule/basculehttp"
 )
 
 const (

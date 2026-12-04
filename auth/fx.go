@@ -19,11 +19,11 @@ import (
 	"go.uber.org/multierr"
 	"go.uber.org/zap"
 
+	"github.com/rdkcentral/ancla/auth"
+	"github.com/rdkcentral/clortho"
+	"github.com/rdkcentral/clortho/clorthofx"
+	"github.com/rdkcentral/touchstone"
 	"github.com/rdkcentral/tr1d1um/internal/viperfx"
-	"github.com/xmidt-org/ancla/auth"
-	"github.com/xmidt-org/clortho"
-	"github.com/xmidt-org/clortho/clorthofx"
-	"github.com/xmidt-org/touchstone"
 )
 
 const module = "tr1d1um.auth"
