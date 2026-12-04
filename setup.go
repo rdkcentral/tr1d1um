@@ -10,7 +10,7 @@ import (
 	"github.com/spf13/viper"
 	"go.uber.org/zap"
 
-	"github.com/xmidt-org/sallust"
+	"github.com/rdkcentral/sallust"
 )
 
 func setupFlagSet(fs *pflag.FlagSet) {

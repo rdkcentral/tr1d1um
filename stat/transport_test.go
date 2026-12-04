@@ -14,9 +14,9 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/xmidt-org/candlelight"
-	"github.com/xmidt-org/tr1d1um/transaction"
-	"github.com/xmidt-org/wrp-go/v5"
+	"github.com/rdkcentral/candlelight"
+	"github.com/rdkcentral/tr1d1um/transaction"
+	"github.com/rdkcentral/wrp-go/v5"
 
 	"github.com/gorilla/mux"
 	"github.com/stretchr/testify/assert"

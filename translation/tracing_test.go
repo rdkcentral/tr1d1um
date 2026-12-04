@@ -16,9 +16,9 @@ import (
 	"go.opentelemetry.io/otel/trace"
 	"go.uber.org/zap"
 
-	"github.com/xmidt-org/candlelight"
-	"github.com/xmidt-org/tr1d1um/transaction"
-	"github.com/xmidt-org/wrp-go/v5"
+	"github.com/rdkcentral/candlelight"
+	"github.com/rdkcentral/tr1d1um/transaction"
+	"github.com/rdkcentral/wrp-go/v5"
 )
 
 // contextCapturingService records the context the endpoint was called with.

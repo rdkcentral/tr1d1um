@@ -26,7 +26,7 @@ import (
 	"go.uber.org/fx/fxtest"
 	"go.uber.org/zap"
 
-	"github.com/xmidt-org/arrange/arrangehttp"
+	"github.com/rdkcentral/arrange/arrangehttp"
 )
 
 const testDevicePath = "/api/v3/device/mac:112233445566/config"

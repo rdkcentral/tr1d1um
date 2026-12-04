@@ -25,11 +25,11 @@ import (
 	"go.uber.org/zap/zapcore"
 	"go.uber.org/zap/zaptest/observer"
 
-	"github.com/xmidt-org/bascule"
-	"github.com/xmidt-org/bascule/basculehttp"
-	"github.com/xmidt-org/bascule/basculejwt"
-	"github.com/xmidt-org/clortho"
-	"github.com/xmidt-org/tokenrate"
+	"github.com/rdkcentral/bascule"
+	"github.com/rdkcentral/bascule/basculehttp"
+	"github.com/rdkcentral/bascule/basculejwt"
+	"github.com/rdkcentral/clortho"
+	"github.com/rdkcentral/tokenrate"
 )
 
 // testBasicToken is a basic auth token.

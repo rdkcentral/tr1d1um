@@ -15,8 +15,8 @@ import (
 	"github.com/prometheus/client_golang/prometheus"
 	"go.uber.org/zap"
 
-	"github.com/xmidt-org/bascule"
-	"github.com/xmidt-org/tr1d1um/paramfilter"
+	"github.com/rdkcentral/bascule"
+	"github.com/rdkcentral/tr1d1um/paramfilter"
 )
 
 const paramConfigKey = "auth.inbound.JWT.Param"

@@ -1,17 +1,13 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: tr1d1um
 Upstream-Contact: John Bass <john_bass2@cable.comcast.com>
-Source: https://github.com/xmidt-org/tr1d1um
+Source: https://github.com/rdkcentral/tr1d1um
 
 Files: NOTICE
 Copyright: SPDX-FileCopyrightText: 2022 Comcast Cable Communications Management, LLC
 License: Apache-2.0
 
 Files: .gitignore
-Copyright: SPDX-FileCopyrightText: 2022 Comcast Cable Communications Management, LLC
-License: Apache-2.0
-
-Files: .whitesource
 Copyright: SPDX-FileCopyrightText: 2022 Comcast Cable Communications Management, LLC
 License: Apache-2.0
 

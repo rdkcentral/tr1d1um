@@ -6,7 +6,7 @@ package stat
 import (
 	"context"
 
-	"github.com/xmidt-org/tr1d1um/transaction"
+	"github.com/rdkcentral/tr1d1um/transaction"
 )
 
 type statRequest struct {

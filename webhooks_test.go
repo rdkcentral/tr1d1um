@@ -17,12 +17,12 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 
-	"github.com/xmidt-org/ancla"
-	anclaauth "github.com/xmidt-org/ancla/auth"
-	"github.com/xmidt-org/ancla/chrysom"
-	"github.com/xmidt-org/ancla/model"
-	"github.com/xmidt-org/ancla/schema"
-	webhook "github.com/xmidt-org/webhook-schema"
+	"github.com/rdkcentral/ancla"
+	anclaauth "github.com/rdkcentral/ancla/auth"
+	"github.com/rdkcentral/ancla/chrysom"
+	"github.com/rdkcentral/ancla/model"
+	"github.com/rdkcentral/ancla/schema"
+	webhook "github.com/rdkcentral/webhook-schema"
 )
 
 // fakeStore is a chrysom.PushReader holding items by owner.

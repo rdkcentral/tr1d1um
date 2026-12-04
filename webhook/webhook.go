@@ -10,10 +10,10 @@ import (
 
 	"go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp"
 
-	"github.com/xmidt-org/ancla/chrysom"
-	"github.com/xmidt-org/candlelight"
-	"github.com/xmidt-org/sallust"
-	"github.com/xmidt-org/tr1d1um/auth"
+	"github.com/rdkcentral/ancla/chrysom"
+	"github.com/rdkcentral/candlelight"
+	"github.com/rdkcentral/sallust"
+	"github.com/rdkcentral/tr1d1um/auth"
 )
 
 type clientConfig struct {

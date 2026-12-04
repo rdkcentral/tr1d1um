@@ -9,9 +9,9 @@ import (
 
 	"github.com/spf13/cast"
 
-	anclaauth "github.com/xmidt-org/ancla/auth"
-	"github.com/xmidt-org/bascule"
-	"github.com/xmidt-org/bascule/basculehttp"
+	anclaauth "github.com/rdkcentral/ancla/auth"
+	"github.com/rdkcentral/bascule"
+	"github.com/rdkcentral/bascule/basculehttp"
 )
 
 // PartnerIDHeader is the header a caller with a basic credential names its

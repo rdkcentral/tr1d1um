@@ -11,8 +11,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/xmidt-org/bascule"
-	"github.com/xmidt-org/bascule/basculejwt"
+	"github.com/rdkcentral/bascule"
+	"github.com/rdkcentral/bascule/basculejwt"
 )
 
 // The errors paramAgeApprover.Approve returns, each joined with

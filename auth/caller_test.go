@@ -20,8 +20,8 @@ import (
 	"go.uber.org/zap/zapcore"
 	"go.uber.org/zap/zaptest/observer"
 
-	"github.com/xmidt-org/bascule"
-	"github.com/xmidt-org/sallust"
+	"github.com/rdkcentral/bascule"
+	"github.com/rdkcentral/sallust"
 )
 
 // protectLogging builds the chain around a handler that logs one line with

@@ -12,9 +12,9 @@ import (
 	"github.com/stretchr/testify/require"
 	"go.uber.org/fx"
 
-	"github.com/xmidt-org/ancla"
-	"github.com/xmidt-org/ancla/schema"
-	"github.com/xmidt-org/tr1d1um/internal/viperfx"
+	"github.com/rdkcentral/ancla"
+	"github.com/rdkcentral/ancla/schema"
+	"github.com/rdkcentral/tr1d1um/internal/viperfx"
 )
 
 func TestNewOutputFormat(t *testing.T) {

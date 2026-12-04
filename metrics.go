@@ -7,7 +7,7 @@ import (
 	"github.com/prometheus/client_golang/prometheus"
 	"go.uber.org/fx"
 
-	"github.com/xmidt-org/touchstone"
+	"github.com/rdkcentral/touchstone"
 )
 
 const (
