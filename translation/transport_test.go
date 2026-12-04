@@ -16,8 +16,8 @@ import (
 
 	"github.com/lestrrat-go/jwx/v4/jwt"
 
+	"github.com/rdkcentral/tr1d1um/transaction"
 	"github.com/xmidt-org/bascule/basculejwt"
-	"github.com/xmidt-org/tr1d1um/transaction"
 
 	"github.com/gorilla/mux"
 	"github.com/stretchr/testify/assert"

@@ -22,10 +22,10 @@ import (
 	"go.uber.org/zap/zapcore"
 	"go.uber.org/zap/zaptest/observer"
 
+	"github.com/rdkcentral/tr1d1um/auth"
+	"github.com/rdkcentral/tr1d1um/paramfilter"
+	transaction "github.com/rdkcentral/tr1d1um/transaction"
 	"github.com/xmidt-org/sallust"
-	"github.com/xmidt-org/tr1d1um/auth"
-	"github.com/xmidt-org/tr1d1um/paramfilter"
-	transaction "github.com/xmidt-org/tr1d1um/transaction"
 	"github.com/xmidt-org/wrp-go/v5"
 )
 

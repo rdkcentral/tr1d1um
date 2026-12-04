@@ -17,13 +17,13 @@ import (
 	"github.com/spf13/cast"
 	"go.uber.org/zap"
 
+	"github.com/rdkcentral/tr1d1um/auth"
+	"github.com/rdkcentral/tr1d1um/paramfilter"
+	"github.com/rdkcentral/tr1d1um/transaction"
 	"github.com/xmidt-org/bascule"
 	"github.com/xmidt-org/bascule/basculejwt"
 	"github.com/xmidt-org/candlelight"
 	"github.com/xmidt-org/sallust"
-	"github.com/xmidt-org/tr1d1um/auth"
-	"github.com/xmidt-org/tr1d1um/paramfilter"
-	"github.com/xmidt-org/tr1d1um/transaction"
 	"github.com/xmidt-org/wrp-go/v5"
 )
 
@@ -260,8 +260,8 @@ func encodeResponse(ctx context.Context, w http.ResponseWriter, resp *transactio
 
 		w.Header().Set("Content-Type", "application/json")
 		// use the device response status code if it's within 520-599 (inclusive) or 403
-		// https://github.com/xmidt-org/tr1d1um/issues/354
-		// https://github.com/xmidt-org/tr1d1um/issues/397
+		// https://github.com/rdkcentral/tr1d1um/issues/354
+		// https://github.com/rdkcentral/tr1d1um/issues/397
 		if errUnmarshall := json.Unmarshal(wrpModel.Payload, &d); errUnmarshall == nil {
 			if http.StatusForbidden == d.StatusCode || (520 <= d.StatusCode && d.StatusCode <= 599) {
 				w.WriteHeader(d.StatusCode)

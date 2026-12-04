@@ -8,8 +8,8 @@ import (
 	"net/http"
 	"strings"
 
-	"github.com/xmidt-org/tr1d1um/auth"
-	"github.com/xmidt-org/tr1d1um/transaction"
+	"github.com/rdkcentral/tr1d1um/auth"
+	"github.com/rdkcentral/tr1d1um/transaction"
 )
 
 // Service defines the behavior of the device statistics Tr1d1um Service.

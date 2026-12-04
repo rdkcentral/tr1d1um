@@ -24,7 +24,7 @@ import (
 	"github.com/xmidt-org/ancla/schema"
 	webhook "github.com/xmidt-org/webhook-schema"
 
-	"github.com/xmidt-org/tr1d1um/transaction"
+	"github.com/rdkcentral/tr1d1um/transaction"
 )
 
 // temporaryError is an error that reports itself as temporary, as a network

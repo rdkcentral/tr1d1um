@@ -15,13 +15,13 @@ import (
 
 	"go.uber.org/zap"
 
+	"github.com/rdkcentral/tr1d1um/paramfilter"
+	"github.com/rdkcentral/tr1d1um/transaction"
 	"github.com/xmidt-org/sallust"
-	"github.com/xmidt-org/tr1d1um/paramfilter"
-	"github.com/xmidt-org/tr1d1um/transaction"
 
 	"github.com/gorilla/mux"
 
-	"github.com/xmidt-org/tr1d1um/auth"
+	"github.com/rdkcentral/tr1d1um/auth"
 	"github.com/xmidt-org/wrp-go/v5"
 )
 

@@ -12,9 +12,9 @@ import (
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/mock"
 
+	"github.com/rdkcentral/tr1d1um/auth"
+	"github.com/rdkcentral/tr1d1um/transaction"
 	"github.com/xmidt-org/bascule/basculehttp"
-	"github.com/xmidt-org/tr1d1um/auth"
-	"github.com/xmidt-org/tr1d1um/transaction"
 )
 
 func TestRequestStat(t *testing.T) {

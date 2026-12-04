@@ -81,7 +81,7 @@ func buildBinary(dir string) (string, error) {
 	if raceBuild {
 		args = append(args, "-race")
 	}
-	args = append(args, "github.com/xmidt-org/tr1d1um")
+	args = append(args, "github.com/rdkcentral/tr1d1um")
 
 	cmd := exec.Command("go", args...) //nolint:gosec // the arguments are the suite's own
 	cmd.Dir = ".."

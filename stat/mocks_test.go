@@ -7,7 +7,7 @@ import (
 	context "context"
 	"net/http"
 
-	"github.com/xmidt-org/tr1d1um/transaction"
+	"github.com/rdkcentral/tr1d1um/transaction"
 
 	mock "github.com/stretchr/testify/mock"
 )

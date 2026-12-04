@@ -16,11 +16,11 @@ import (
 	"go.uber.org/fx/fxevent"
 	"go.uber.org/zap"
 
+	"github.com/rdkcentral/tr1d1um/auth"
+	"github.com/rdkcentral/tr1d1um/internal/viperfx"
+	"github.com/rdkcentral/tr1d1um/webhook"
 	"github.com/xmidt-org/touchstone"
 	"github.com/xmidt-org/touchstone/touchhttp"
-	"github.com/xmidt-org/tr1d1um/auth"
-	"github.com/xmidt-org/tr1d1um/internal/viperfx"
-	"github.com/xmidt-org/tr1d1um/webhook"
 
 	"github.com/spf13/pflag"
 	"github.com/spf13/viper"

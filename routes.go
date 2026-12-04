@@ -20,6 +20,12 @@ import (
 	"go.uber.org/fx"
 	"go.uber.org/zap"
 
+	"github.com/rdkcentral/tr1d1um/auth"
+	"github.com/rdkcentral/tr1d1um/internal/viperfx"
+	"github.com/rdkcentral/tr1d1um/paramfilter"
+	"github.com/rdkcentral/tr1d1um/stat"
+	"github.com/rdkcentral/tr1d1um/transaction"
+	"github.com/rdkcentral/tr1d1um/translation"
 	"github.com/xmidt-org/ancla"
 	"github.com/xmidt-org/ancla/schema"
 	"github.com/xmidt-org/arrange/arrangehttp"
@@ -29,12 +35,6 @@ import (
 	"github.com/xmidt-org/sallust/sallusthttp"
 	"github.com/xmidt-org/touchstone"
 	"github.com/xmidt-org/touchstone/touchhttp"
-	"github.com/xmidt-org/tr1d1um/auth"
-	"github.com/xmidt-org/tr1d1um/internal/viperfx"
-	"github.com/xmidt-org/tr1d1um/paramfilter"
-	"github.com/xmidt-org/tr1d1um/stat"
-	"github.com/xmidt-org/tr1d1um/transaction"
-	"github.com/xmidt-org/tr1d1um/translation"
 	webhook "github.com/xmidt-org/webhook-schema"
 )
 

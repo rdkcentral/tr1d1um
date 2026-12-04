@@ -1,9 +1,13 @@
 # tr1d1um
 
-[![Build Status](https://github.com/xmidt-org/tr1d1um/actions/workflows/ci.yml/badge.svg)](https://github.com/xmidt-org/tr1d1um/actions/workflows/ci.yml)
-[![codecov.io](http://codecov.io/github/xmidt-org/tr1d1um/coverage.svg?branch=main)](http://codecov.io/github/xmidt-org/tr1d1um?branch=main)
-[![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/xmidt-org/tr1d1um/blob/main/LICENSE)
-[![GitHub Release](https://img.shields.io/github/release/xmidt-org/tr1d1um.svg)](CHANGELOG.md)
+[![Build Status](https://github.com/rdkcentral/tr1d1um/actions/workflows/ci.yml/badge.svg)](https://github.com/rdkcentral/tr1d1um/actions/workflows/ci.yml)
+[![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/rdkcentral/tr1d1um/blob/main/LICENSE)
+[![GitHub Release](https://img.shields.io/github/release/rdkcentral/tr1d1um.svg)](CHANGELOG.md)
+
+> [!NOTE]
+> This repository moved from [xmidt-org/tr1d1um](https://github.com/xmidt-org/tr1d1um).
+> The Go module path is now `github.com/rdkcentral/tr1d1um`. To migrate, change
+> imports of `github.com/xmidt-org/tr1d1um` to `github.com/rdkcentral/tr1d1um`.
 
 
 ## Summary
@@ -78,7 +82,7 @@ Find more information on the [Go website](https://golang.org/doc/install).
 Then, clone the repository and build using make:
 
 ```bash
-git clone git@github.com:xmidt-org/tr1d1um.git
+git clone git@github.com:rdkcentral/tr1d1um.git
 cd tr1d1um
 make build
 ```

@@ -1,4 +1,4 @@
-module github.com/xmidt-org/tr1d1um
+module github.com/rdkcentral/tr1d1um
 
 go 1.27.3
 

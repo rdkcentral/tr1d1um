@@ -9,8 +9,8 @@ import (
 
 	"net/http"
 
-	"github.com/xmidt-org/tr1d1um/auth"
-	"github.com/xmidt-org/tr1d1um/transaction"
+	"github.com/rdkcentral/tr1d1um/auth"
+	"github.com/rdkcentral/tr1d1um/transaction"
 
 	"github.com/xmidt-org/wrp-go/v5"
 	"github.com/xmidt-org/wrphttp"
