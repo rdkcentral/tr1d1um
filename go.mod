@@ -9,7 +9,7 @@ retract [v0.12.5, v0.12.17]
 require (
 	github.com/gorilla/mux v1.8.1
 	github.com/justinas/alice v1.2.0
-	github.com/lestrrat-go/jwx/v4 v4.7.0
+	github.com/lestrrat-go/jwx/v4 v4.7.1
 	github.com/prometheus/client_golang v1.25.0
 	github.com/rdkcentral/ancla v0.7.6
 	github.com/rdkcentral/arrange v0.5.16
