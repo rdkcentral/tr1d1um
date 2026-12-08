@@ -9,7 +9,7 @@ retract [v0.12.5, v0.12.17]
 require (
 	github.com/gorilla/mux v1.8.1
 	github.com/justinas/alice v1.2.0
-	github.com/lestrrat-go/jwx/v4 v4.7.1
+	github.com/lestrrat-go/jwx/v4 v4.7.2
 	github.com/prometheus/client_golang v1.25.0
 	github.com/rdkcentral/ancla v0.7.6
 	github.com/rdkcentral/arrange v0.5.16
@@ -53,7 +53,7 @@ require (
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/grpc-ecosystem/grpc-gateway/v2 v2.32.0 // indirect
 	github.com/kylelemons/godebug v1.1.0 // indirect
-	github.com/lestrrat-go/dsig v1.4.0 // indirect
+	github.com/lestrrat-go/dsig v1.5.0 // indirect
 	github.com/lestrrat-go/option/v3 v3.0.0-alpha1 // indirect
 	github.com/munnerz/goautoneg v0.0.0-20191010083416-a7dc8b61c822 // indirect
 	github.com/pandatix/go-abnf v0.5.5 // indirect
