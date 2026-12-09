@@ -85,8 +85,8 @@ github.com/rdkcentral/retry v0.0.13 h1:U47Ye3x9i8PIFFsZsk8IMo9GbMHkjd2QTHl/qNicw
 github.com/rdkcentral/retry v0.0.13/go.mod h1:uHLkXqSYuqJ1gevWkBxIHoPB8U1dOcXvTSQZerN0iEk=
 github.com/rdkcentral/sallust v0.2.12 h1:h/zPmnozv6vEqYdiFIrjFcw9dEg9ZbKAoY8cs/GYXTU=
 github.com/rdkcentral/sallust v0.2.12/go.mod h1:wK3HUwqA+FNnkLE9nvQKBa3vjyibtIuMc6NW49fm/aw=
-github.com/rdkcentral/tokenrate v0.1.2 h1:R89eGFqSusAVgNcv0XnWBug9wE4oJxInUMZYMpJPMpI=
-github.com/rdkcentral/tokenrate v0.1.2/go.mod h1:gaOhQWCrqz5V0EHelShVn0dFQyq0GcLF2s0khX0b+SU=
+github.com/rdkcentral/tokenrate v0.1.3 h1:S5nbA1+vaLpWir3TbI84iW2HCFTIkoFvERdQp0+OUpk=
+github.com/rdkcentral/tokenrate v0.1.3/go.mod h1:gaOhQWCrqz5V0EHelShVn0dFQyq0GcLF2s0khX0b+SU=
 github.com/rdkcentral/touchstone v0.1.11 h1:oyt6pDrBW5C+92JLWXWkoLYVy8Z1lY2w8BafG92EToY=
 github.com/rdkcentral/touchstone v0.1.11/go.mod h1:tKNAXOqGnu7IzfV9wgstgj2jpcBsScIyySzyfsJ9xw8=
 github.com/rdkcentral/urlegit v0.1.35 h1:mpAVvzeQs6eEFxBkfPhnZJRotlPhA/puZZjxIgvMy5o=
