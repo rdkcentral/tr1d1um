@@ -73,10 +73,10 @@ github.com/rdkcentral/bascule v1.8.7 h1:lUVP8v7NvO8seqyJ0f/lccGuTpOhlB8eBMs+Jvij
 github.com/rdkcentral/bascule v1.8.7/go.mod h1:qD4aVBZRaOKIy18H7vQiD6xWjRd7MmSsKc3Tg6JmxJ4=
 github.com/rdkcentral/candlelight v0.4.5 h1:Uy5sRBpVGo3gklVweW+759U70wIf9ndxm0t4FdNuNWg=
 github.com/rdkcentral/candlelight v0.4.5/go.mod h1:/hwj+wRN9MHSt5DP08pnTk3eWZ3SePFWwqcLV79Pb/M=
-github.com/rdkcentral/chronon v0.1.17 h1:UvB1U7WMLYcY91H49hXRS5oNIhqUctwgFBmrEc0bz80=
-github.com/rdkcentral/chronon v0.1.17/go.mod h1:5YKbczXD23NG/cWo8pm4cd/zV95EGm0nHHjmIUxeIi8=
-github.com/rdkcentral/clortho v0.5.8 h1:+hqPTQHeISc4/duY9fpCZcIc9/woCfCJ+kxU5DyLcsM=
-github.com/rdkcentral/clortho v0.5.8/go.mod h1:mcVmrO21EquWbZJXC2+51NI7zqwsNkLhJcEYsaMVMqA=
+github.com/rdkcentral/chronon v0.1.18 h1:nfbP5clSr1c2DQiJE2mPNocw4EaMppxDs0+5KTtNIec=
+github.com/rdkcentral/chronon v0.1.18/go.mod h1:5YKbczXD23NG/cWo8pm4cd/zV95EGm0nHHjmIUxeIi8=
+github.com/rdkcentral/clortho v0.5.10 h1:oD2Q+vsGeQ7s92IPsOb/lPvght4vL4vhqR+L7kxyuF8=
+github.com/rdkcentral/clortho v0.5.10/go.mod h1:zuh7j4SuYkkQ6Nr50K33OrAkU94AJJNTq4g4z5PxUyg=
 github.com/rdkcentral/eventor v1.0.55 h1:RQVwoG1v28xw9vGsKNCSlshscBdkkGvuA6hlq2NNZlQ=
 github.com/rdkcentral/eventor v1.0.55/go.mod h1:KhQoWpaYcjoDxtrcVPuM0o/XwCtSI0+HQ6PxOAYYCOY=
 github.com/rdkcentral/httpaux v0.4.9 h1:bpqqqmzARZtRLEpiB5sybQOmH8AHQMuFILHO8rwPa3k=
