@@ -13,7 +13,7 @@ require (
 	github.com/prometheus/client_golang v1.25.0
 	github.com/rdkcentral/ancla v0.7.6
 	github.com/rdkcentral/arrange v0.5.16
-	github.com/rdkcentral/bascule v1.8.7
+	github.com/rdkcentral/bascule v1.8.8
 	github.com/rdkcentral/candlelight v0.4.6
 	github.com/rdkcentral/clortho v0.5.10
 	github.com/rdkcentral/httpaux v0.4.9
