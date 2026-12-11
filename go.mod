@@ -22,7 +22,7 @@ require (
 	github.com/rdkcentral/tokenrate v0.1.3
 	github.com/rdkcentral/touchstone v0.1.12
 	github.com/rdkcentral/webhook-schema v0.2.11
-	github.com/rdkcentral/wrp-go/v5 v5.4.9
+	github.com/rdkcentral/wrp-go/v5 v5.4.10
 	github.com/rdkcentral/wrphttp v0.4.5
 	github.com/spf13/cast v1.10.0
 	github.com/spf13/pflag v1.1.0
