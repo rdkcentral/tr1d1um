@@ -95,8 +95,8 @@ github.com/rdkcentral/webhook-schema v0.2.12 h1:ANFT4kIf5aW01/BiSjQzYCQu2ZvQHDwJ
 github.com/rdkcentral/webhook-schema v0.2.12/go.mod h1:QRaLBe/Srk6XDy//RjnsYhf+Jk6JwFvmPPCHSeS4R+E=
 github.com/rdkcentral/wrp-go/v5 v5.4.10 h1:73UKFVUWZwd/08gmRlSzAf3NQnAWsOoz9b9FEgzzAxw=
 github.com/rdkcentral/wrp-go/v5 v5.4.10/go.mod h1:qxUzZD2aPqnhxmQHl55R+nbogR0F5kJReQnPcGenZpg=
-github.com/rdkcentral/wrphttp v0.4.7 h1:NInT7yqssTHoBGCrYLFK1A7yHok0vD8QJTuutWBKXAw=
-github.com/rdkcentral/wrphttp v0.4.7/go.mod h1:XKYHzsHp84ngzEe+5AWsUuUeYxd2YVHLwtAcvZrUf9c=
+github.com/rdkcentral/wrphttp v0.4.8 h1:UnAeFFcgM7c4F3gQ1xioZ7q6OOK8dG8DUxLWMc7EtE8=
+github.com/rdkcentral/wrphttp v0.4.8/go.mod h1:dmB6xFg1Sx5Q3PRaCHiajduesmzialxWHo9eFxoYE3A=
 github.com/rogpeppe/go-internal v1.9.0 h1:73kH8U+JUqXU8lRuOHeVHaa/SZPifC7BkcraZVejAe8=
 github.com/rogpeppe/go-internal v1.9.0/go.mod h1:WtVeX8xhTBvf0smdhujwtBcq4Qrzq/fJaraNFVN+nFs=
 github.com/sagikazarmark/locafero v0.12.0 h1:/NQhBAkUb4+fH1jivKHWusDYFjMOOKU88eegjfxfHb4=
